@@ -1,0 +1,11 @@
+Origin: Nexvion
+Label: Nexvion
+Suite: stable
+Codename: stable
+Architectures: aarch64
+Components: main
+Description: Nexvion APT Repository
+Date: Mon, 21 Dec 2026 16:50:43 +0000
+SHA256:
+ 69cb9394ac49dc88ad52249230339d0c22e371b9f56add042e426a54e4ff15a0 383 main/binary-aarch64/Packages
+ 9f4ddfaf8db83dd5b4d03a244c6d4c7d10334172d84f5460a1c4825f21086220 297 main/binary-aarch64/Packages.gz
