@@ -1,3 +1,28 @@
+**🚀 Install Nexvion on Termux**
+
+One-Command Installation
+
+Step 1: Open your Termux application.
+
+Step 2: Copy the following command and run it in your Termux shell:
+
+curl -fsSL https://uddinmdsamal-wq.github.io/nexvion-apt/install.sh -o install.sh && bash install.sh
+
+Step 3: Wait for the installation process to complete.
+
+The installer automatically:
+
+- Checks device architecture.
+- Downloads the Nexvion public GPG key.
+- Configures the Nexvion APT repository.
+- Updates package lists.
+- Installs Nexvion.
+
+Verify Installation:
+
+nex --version
+
+Note: Currently supports Termux on "aarch64" architecture.
 
 # NEXVION
 
