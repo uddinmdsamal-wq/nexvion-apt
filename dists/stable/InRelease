@@ -5,18 +5,24 @@ Origin: Nexvion
 Label: Nexvion
 Suite: stable
 Codename: stable
-Architectures: aarch64
+Architectures: aarch64 arm x86_64 i686
 Components: main
 Description: Nexvion APT Repository
-Date: Mon, 21 Dec 2026 16:50:43 +0000
+Date: Tue, 22 Dec 2026 16:36:36 +0000
 SHA256:
- 69cb9394ac49dc88ad52249230339d0c22e371b9f56add042e426a54e4ff15a0 383 main/binary-aarch64/Packages
- 9f4ddfaf8db83dd5b4d03a244c6d4c7d10334172d84f5460a1c4825f21086220 297 main/binary-aarch64/Packages.gz
+ 7ba3898c25196e77abe07bbf43ae62c539cfbbb672be6792d5ab2722fbef37b1 383 main/binary-aarch64/Packages
+ 918c61b644b4d5fcef65d7f0848741f4f294ad4329cba50967f2f623261d367e 296 main/binary-aarch64/Packages.gz
+ 7df9ef990339c1118076855365f4b4734ea12aa1a8843691604a924ebe08595c 375 main/binary-arm/Packages
+ 7eff7b00f1c93aea58bab20a3109186b4c3e4d5d8df7c53db21d2144f42bc55e 294 main/binary-arm/Packages.gz
+ 1f6747ba6c78f2ec4bcd3f4e59671f5c62a9bcc25a91a075e384f27497506975 381 main/binary-x86_64/Packages
+ 6df2153218acffcb97414ea4d62c64796c857a739ae9a0bebb65b87ab5814192 298 main/binary-x86_64/Packages.gz
+ 4cbe097b935c528f9c8cf4d22a4e86fcaf2e5e52da21b297a51dfda08e663395 377 main/binary-i686/Packages
+ 6e1a3b0f0e7711c867fb130aef1a3bf5228be75b29ba4cb207ac1a4a42debf17 297 main/binary-i686/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayleOhsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndj0ogD/Y9DqBbzI4pTjhl+S/Ygd
-gOgZoPXJ34aEJgu6BW93JroBALpO6UTThqCg6ioOAn/9bXPhptrpvDBOURPTGjah
-BRMD
-=7924
+iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayqomhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndiydwD8CLaBTIntg10m2RjKKYrP
+DdmfdUB9J9Lv/mX1600PD5IBAJE3vkdvO6+6uUyRHyBTC7TET2uuwsxBXVnfYQep
+CuIM
+=+WUM
 -----END PGP SIGNATURE-----
