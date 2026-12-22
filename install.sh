@@ -1,13 +1,14 @@
+
 #!/data/data/com.termux/files/usr/bin/bash
 
-set -e
+set -Eeuo pipefail
 
 # ==========================================
 #             NEXVION INSTALLER
-#                  v1.1.0
+#                  v1.1.1
 # ==========================================
 
-VERSION="1.1.0"
+VERSION="1.1.1"
 REPO_URL="https://uddinmdsamal-wq.github.io/nexvion-apt"
 
 KEYRING_DIR="$PREFIX/etc/apt/keyrings"
@@ -16,6 +17,20 @@ SOURCE_DIR="$PREFIX/etc/apt/sources.list.d"
 KEYRING_FILE="$KEYRING_DIR/nexvion.gpg"
 SOURCE_FILE="$SOURCE_DIR/nexvion.list"
 
+TEMP_KEY="${KEYRING_FILE}.tmp"
+
+# ------------------------------------------
+# Error Handler
+# ------------------------------------------
+
+trap 'rm -f "$TEMP_KEY"' EXIT
+
+error() {
+    echo
+    echo "[ERROR] $1"
+    exit 1
+}
+
 # ------------------------------------------
 # Display Header
 # ------------------------------------------
@@ -23,10 +38,19 @@ SOURCE_FILE="$SOURCE_DIR/nexvion.list"
 clear
 
 echo "=========================================="
-echo "          N E X V I O N"
-echo "       PACKAGE MANAGER v$VERSION"
+echo "             N E X V I O N"
+echo "          PACKAGE MANAGER v$VERSION"
 echo "=========================================="
 echo
+
+# ------------------------------------------
+# Environment Validation
+# ------------------------------------------
+
+[ -n "${PREFIX:-}" ] || error "Termux environment not detected."
+
+[ -x "$PREFIX/bin/apt" ] || error "APT not found."
+[ -x "$PREFIX/bin/dpkg" ] || error "DPKG not found."
 
 # ------------------------------------------
 # Architecture Detection
@@ -35,13 +59,11 @@ echo
 ARCH="$(dpkg --print-architecture)"
 
 case "$ARCH" in
-    aarch64|arm|x86_64|i686)
+    aarch64|arm|i686|x86_64)
         echo "[OK] Supported architecture: $ARCH"
         ;;
-
     *)
-        echo "[ERROR] Unsupported architecture: $ARCH"
-        exit 1
+        error "Unsupported architecture: $ARCH"
         ;;
 esac
 
@@ -53,19 +75,23 @@ echo
 
 echo "[1/5] Checking dependencies..."
 
-pkg install curl -y
+if ! command -v curl >/dev/null 2>&1; then
+    pkg install curl -y
+fi
+
+command -v curl >/dev/null 2>&1 ||
+    error "Could not install curl."
 
 echo "[OK] Dependencies ready."
 echo
 
 # ------------------------------------------
-# Create APT Directories
+# Prepare APT Directories
 # ------------------------------------------
 
 echo "[2/5] Preparing APT directories..."
 
-mkdir -p "$KEYRING_DIR"
-mkdir -p "$SOURCE_DIR"
+mkdir -p "$KEYRING_DIR" "$SOURCE_DIR"
 
 echo "[OK] Directories prepared."
 echo
@@ -76,10 +102,15 @@ echo
 
 echo "[3/5] Downloading repository keyring..."
 
-curl -fsSL "$REPO_URL/nexvion-archive-keyring.gpg" \
-    -o "$KEYRING_FILE"
+curl -fLsS --retry 3 \
+    "$REPO_URL/nexvion-archive-keyring.gpg" \
+    -o "$TEMP_KEY"
 
-chmod 644 "$KEYRING_FILE"
+[ -s "$TEMP_KEY" ] ||
+    error "Downloaded keyring is empty."
+
+chmod 644 "$TEMP_KEY"
+mv -f "$TEMP_KEY" "$KEYRING_FILE"
 
 echo "[OK] Repository keyring installed."
 echo
@@ -90,8 +121,9 @@ echo
 
 echo "[4/5] Configuring Nexvion repository..."
 
-echo "deb [signed-by=$KEYRING_FILE] $REPO_URL stable main" \
-    > "$SOURCE_FILE"
+cat > "$SOURCE_FILE" <<EOF
+deb [arch=$ARCH signed-by=$KEYRING_FILE] $REPO_URL stable main
+EOF
 
 chmod 644 "$SOURCE_FILE"
 
@@ -102,17 +134,25 @@ echo
 # Update & Install Nexvion
 # ------------------------------------------
 
-echo "[5/5] Installing Nexvion..."
+echo "[5/5] Updating package lists..."
 
-apt update
+apt update ||
+    error "APT repository update failed."
 
-pkg install nexvion -y
+echo
+echo "Installing Nexvion v$VERSION..."
+
+apt install nexvion -y ||
+    error "Nexvion installation failed."
 
 echo
 
 # ------------------------------------------
 # Installation Verification
 # ------------------------------------------
+
+command -v nex >/dev/null 2>&1 ||
+    error "Nexvion executable not found."
 
 echo "=========================================="
 echo "       NEXVION INSTALLATION COMPLETE"
@@ -124,7 +164,8 @@ echo "Version      : $VERSION"
 
 echo
 echo "Installed version:"
-nex --version
+nex --version ||
+    error "Version verification failed."
 
 echo
 echo "=========================================="

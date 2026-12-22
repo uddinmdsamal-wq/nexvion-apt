@@ -1,12 +1,12 @@
 Package: nexvion
-Version: 1.1.0
+Version: 1.1.1
 Architecture: aarch64
-Maintainer: Nexvion
-Filename: pool/main/n/nexvion/nexvion_1.1.0_aarch64.deb
-Size: 28772
-MD5sum: 021d4b2a0df6a77b6f1370ba4d73a32c
-SHA1: 0a7efa6a55d19371f1c488bc514688f2e7b4477a
-SHA256: 8b412fab88911b5846d2d4e6442a76140851e7d5f7a0e1c406fbb7b33b1c9f38
+Maintainer: Nexvion Team
+Filename: pool/n/nexvion/nexvion_1.1.1_aarch64.deb
+Size: 288326
+MD5sum: 9c99a72371ccccdd98d38abc9944cdc1
+SHA1: 625a0a347eda312abd43002e103c532ebde58162
+SHA256: a9db58cea15f365b9790bb6f77958011fa2c66a7068defa852e7515a50529a7c
 Description: Nexvion Package Manager
  A native C++ package manager for Termux.
 
