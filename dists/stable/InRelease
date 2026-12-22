@@ -7,7 +7,7 @@ Suite: stable
 Codename: stable
 Architectures: aarch64 arm i686 x86_64
 Components: main
-Date: Tue, 22 Dec 2026 19:50:45 +0000
+Date: Tue, 22 Dec 2026 19:52:33 UTC
 Description: Nexvion APT Repository
 SHA256:
  36afc0404b10fa1649fc529f9a43e549fc39ab045634ce7cd6367a5c4e150130              384 main/binary-aarch64/Packages
@@ -20,9 +20,9 @@ SHA256:
  c432fd73bfe9cf5937696113f26ddb5fe7bac928ba694ad2c0c79c86457dffd6              296 main/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayrUlRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndibOAD/STVYFNQEcc88BgX/tVG6
-+fc6GCrELD8+rE1Bv++A7x0A/0tReaDyVrUxQKLYox2AhX8CehqNox+giK3vwSU/
-JkMP
-=9sKN
+iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayrVARsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndhH8wD/XcEbpVlknvMgsbBzIduE
+Hdgz2YaprNWkhTaRWsLkb+cBAJZNVrs/FgbiaF5MN6VJt0kwc3cvr+hw/LzgTjzl
+bFgC
+=azT/
 -----END PGP SIGNATURE-----
