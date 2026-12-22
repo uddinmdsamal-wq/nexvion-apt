@@ -5,24 +5,24 @@ Origin: Nexvion
 Label: Nexvion
 Suite: stable
 Codename: stable
-Architectures: aarch64 arm x86_64 i686
+Architectures: aarch64 arm i686 x86_64
 Components: main
+Date: Wed, 23 Dec 2026 01:46:03 +0600
 Description: Nexvion APT Repository
-Date: Wed, 23 Dec 2026 00:45:21 +0600
 SHA256:
- 7f8facd85d657be3d5ae57d21a3d680ef7b981ab7d2cb01d7ebc2c29d8ca1b3f 384 main/binary-aarch64/Packages
- 392b0727f5d8486717e7947e9222d678db837b6c2421c140455002c737e935c3 297 main/binary-aarch64/Packages.gz
- 4081569df3e2bf8331d0015fda71382478950b4743c1ac291ad1ac3235731068 376 main/binary-arm/Packages
- 92631dd45f69d83a93b5f40c866fb3d7c0e0dc8d9895bc7ec30701f3d8f4f4fd 296 main/binary-arm/Packages.gz
- 7561d55c33999364c3f56f8272dee6b8ed7b90f88cd05d4c9f1c99f00313f4d6 382 main/binary-x86_64/Packages
- ffdc1333eebeaf7554010b89f5dca04145dc2b11f9d8fdfec9ca46bbdec8d742 296 main/binary-x86_64/Packages.gz
- 32c24d436559473c7e2684e3c7f2a310f250b33c2ec968997f23e3c58698ffd3 378 main/binary-i686/Packages
- 23693edaedd91cc40d3d7cb1477f068600b2b609ba3f771374aab76961c7c9d8 296 main/binary-i686/Packages.gz
+ 36afc0404b10fa1649fc529f9a43e549fc39ab045634ce7cd6367a5c4e150130              384 main/binary-aarch64/Packages
+ 0514e20771d20469854cec3468070007407ab1a29844e9718bca366f211a9104              295 main/binary-aarch64/Packages.gz
+ 1947d6ce4d0f50e82a7bc7e5cc658cdb819ac38b812a1487d8748623375d5efc              376 main/binary-arm/Packages
+ 19fdd71fb678277c14a0fcf8e635c68b6bc64633bead229c7a9c861c824fa754              297 main/binary-arm/Packages.gz
+ 359cc49dc0be5d1615e4f43336d32827b63e80b1155b4db55e1d4b1bb2725c97              378 main/binary-i686/Packages
+ dc87336a3d20c35d6120c2c6a322fc5df0f3d3fb2d9b607fe996c703db943bc5              294 main/binary-i686/Packages.gz
+ 9026b508d2afb6840fc7896641a8a535693e1461549f7466b94df797f1272d78              382 main/binary-x86_64/Packages
+ c432fd73bfe9cf5937696113f26ddb5fe7bac928ba694ad2c0c79c86457dffd6              296 main/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayrFihsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndguBwEA101amvt6JQx9cK7LPAh9
-UJ7oPtT1gSb4aRioXdgrLSgA/jsfq9XZcuFfeN39XYqFpbJ7WAcuxkUkY906MxTd
-kV8H
-=FCFP
+iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayrT9xsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndiNSwEA/qIkHEfwJXu1lf1wdAN/
+nuUhd/1HqhExGX0iqWrGnyUA/1xDLPFy9Kwb4/oybhEV0XZgKiuU2ZepfrcVVA5R
+PmEJ
+=ashK
 -----END PGP SIGNATURE-----

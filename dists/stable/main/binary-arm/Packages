@@ -3,10 +3,10 @@ Version: 1.1.1
 Architecture: arm
 Maintainer: Nexvion Team
 Filename: pool/n/nexvion/nexvion_1.1.1_arm.deb
-Size: 256016
-MD5sum: 2a874f838f6c7946c71fc8287e531bf6
-SHA1: 61f38bdc20ba5ef70c4a85cf3359922be6380fd9
-SHA256: 4191c558d8ffdb5f75ad345a8bdd76375018a28247c7ffb0d115b899fd181b13
+Size: 256068
+MD5sum: 42f83dce22fef38df79abc6e1b1b7e6c
+SHA1: 59328829eeed889963382c227adfb60bee2bc87b
+SHA256: e01d7afd3ef2ff4f910d8ca35adbdc52a6358c8537f10587567e259d1474e441
 Description: Nexvion Package Manager
  A native C++ package manager for Termux.
 
