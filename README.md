@@ -15,6 +15,8 @@ Personal family details and date of birth are intentionally excluded from this p
 Founded and Created by: **MD Saiyedul Mursalin**
 Creator's Father's name: **MD Samal Uddin**
 Creator's Mother's name: **Muktoza Khatun**
+Birth Of Creator: **16/3/2012**
+Creator Age: **14 years**
 Project: Nexvion
 Latest development release documented here: **v1.1.1**
 First public APT release: **v1.0.0 — 21 December 2026**
