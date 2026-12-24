@@ -1,28 +1,58 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Origin: Nexvion
-Label: Nexvion
-Suite: stable
-Codename: stable
 Architectures: aarch64 arm i686 x86_64
+Codename: stable
 Components: main
-Date: Tue, 22 Dec 2026 19:52:33 UTC
-Description: Nexvion APT Repository
+Date: Thu, 24 Dec 2026 16:01:57 +0000
+Label: Nexvion
+Origin: Nexvion
+Suite: stable
+MD5Sum:
+ d460ccd616d242e772ffa9eafffedbc0              156 Release
+ dc1449804ded758f38fdb4de7bee7674              398 main/binary-aarch64/Packages
+ 6c5630e7a6ab7728b4e516fa46d363e6              297 main/binary-aarch64/Packages.gz
+ 682add6920a54a5b7649fdb0d2ff7e76              390 main/binary-arm/Packages
+ a7b9473c47ce7d79ffc320b63e8edffc              294 main/binary-arm/Packages.gz
+ b2b11fd622558d7de535588c187146bd              392 main/binary-i686/Packages
+ e6733a5c854d8147016d03724dda9d49              294 main/binary-i686/Packages.gz
+ 7793db41e1fe8bba06a1607d52a70658              396 main/binary-x86_64/Packages
+ 3e0e25ec3adb26109d6d5183e0bebee1              296 main/binary-x86_64/Packages.gz
+SHA1:
+ 60bd324bd918e56820181d1dd2ef9527d202dec8              156 Release
+ 397f82c06666c2e7d89a7f6cafd76592390f442c              398 main/binary-aarch64/Packages
+ bc5550f657695e3437cb11033beb1d8bda68db74              297 main/binary-aarch64/Packages.gz
+ 100473e017edfc18bf8618ea912efb3ec4c9f048              390 main/binary-arm/Packages
+ df5c685bf0f678368057fb300480306ddaddf813              294 main/binary-arm/Packages.gz
+ fa3be2a213c8eca3752e991bc2bcd94b39bff29c              392 main/binary-i686/Packages
+ 338ec1777a298708d6fc5b3b60c85e0a50161f42              294 main/binary-i686/Packages.gz
+ 12a9c13a974220a0eb6cfd93e6f82c7862694092              396 main/binary-x86_64/Packages
+ a55b40f73ae143c91ae10a6c25ef5206154bc145              296 main/binary-x86_64/Packages.gz
 SHA256:
- 36afc0404b10fa1649fc529f9a43e549fc39ab045634ce7cd6367a5c4e150130              384 main/binary-aarch64/Packages
- 0514e20771d20469854cec3468070007407ab1a29844e9718bca366f211a9104              295 main/binary-aarch64/Packages.gz
- 1947d6ce4d0f50e82a7bc7e5cc658cdb819ac38b812a1487d8748623375d5efc              376 main/binary-arm/Packages
- 19fdd71fb678277c14a0fcf8e635c68b6bc64633bead229c7a9c861c824fa754              297 main/binary-arm/Packages.gz
- 359cc49dc0be5d1615e4f43336d32827b63e80b1155b4db55e1d4b1bb2725c97              378 main/binary-i686/Packages
- dc87336a3d20c35d6120c2c6a322fc5df0f3d3fb2d9b607fe996c703db943bc5              294 main/binary-i686/Packages.gz
- 9026b508d2afb6840fc7896641a8a535693e1461549f7466b94df797f1272d78              382 main/binary-x86_64/Packages
- c432fd73bfe9cf5937696113f26ddb5fe7bac928ba694ad2c0c79c86457dffd6              296 main/binary-x86_64/Packages.gz
+ b96296bfd3a4f2bd6db7f5812f4ac504d2b77616dce6693f49a537de2128a5ce              156 Release
+ 74f85d7061b529e950f31597bdd3fd14ea7a9ffad7998698bf2711bab914eaca              398 main/binary-aarch64/Packages
+ e836c3485510dc6ed958b240a53cb98f72a6c7d501168824dfdb6350ca7ee8ac              297 main/binary-aarch64/Packages.gz
+ 12015856a3ad9ddc933bb64cb8d78f1527d09ad9a6102a9e563a065a0db8a779              390 main/binary-arm/Packages
+ 94f47a3958a426d6f8d6fa9c0abadf08a0f379314f3c4cf8c6fb19c28f40862c              294 main/binary-arm/Packages.gz
+ 4bdbf88db630b2d5cdcfe8bef5196bc5fcc5cf8d4b61ff56686865ded2cbe7d7              392 main/binary-i686/Packages
+ cc4a53a9162dad9ab8715de86e9421284faf21b65333d1329d018ccfc6466d9c              294 main/binary-i686/Packages.gz
+ 6b52c0058346c42ff8a264d69c49c905459c3651f0a216ce6807d26b808c4664              396 main/binary-x86_64/Packages
+ 89e47c8717b597325073bd0e4253ac656aaf97ff662a407a30f47acb84ced71c              296 main/binary-x86_64/Packages.gz
+SHA512:
+ 5f76933c1f3479080d1a1196a6ff02a8912c9d9bc6fe2c97cce576b3ef719310caf25a827cc1e6fea20f9862c8faacc4360270f4b0fbfbacd44e9b7dd9e4c02d              156 Release
+ ff6c4e5338d9afeb1424b20da6955d9c3596bcf6e6d249ca456ffd875ccf842f6c3dbf8eb62c7149ea2ec671d89c9d50457d2fe6bd864275f404aeb5593e658b              398 main/binary-aarch64/Packages
+ d6fac4666db5361f1f494cc2f82a3b173fbaed72d73aa7aca53b3a06215bb483e73fee66b8445eeff13b29a5cb216f577d6139efacd87c852d5f838a9cdacc6d              297 main/binary-aarch64/Packages.gz
+ b0c6a808091207d27f17a48792d9969bd6d34d9edcb96ae137626720f6dfb635111533f3754c986413a25dde873a94c587caa932a338c86c28eaedc131235962              390 main/binary-arm/Packages
+ ca4b3d5e8e0d0cd53fd4a4ae40c4d24ae2210d124a55d3d53d2d5a6aedddb2c8452bd4e73f4e85ee607843e753b6cfd26dfc282eb123cb9c46a010dcf6cc4425              294 main/binary-arm/Packages.gz
+ c3f5d86a7a1c9858b06890a8daabd7b5865df68b771a7835536dc5e13e455e7bf0eb9d54c16a10af7b016c24b81b1f48a5423055290b5f8d04b25052b472b6f1              392 main/binary-i686/Packages
+ a359b2377a58e10bb7dbe481276dada3d4caca51997ad37fe238d99358a83d0b372f37d834d14eb5735166d611708186b00aca15407c632d4d9ea7d2eb8b82bb              294 main/binary-i686/Packages.gz
+ 89539f5d91f21f0c81895c01e4334dda283f0b5e7e145715d9eb252ee3767d9ad956993d082e6c193f9d3da7dd71d0c6f54644a7d9922fdd63074886138fc21a              396 main/binary-x86_64/Packages
+ af574eb8ca76eb6645c59898c56fa1d3e7568459a827bb209b1ba11928963f89f06aa50e63882611e26fa835eb273ed5e71b6609a74ae50427808cf69475d0f5              296 main/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCayrVARsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndhH8wD/XcEbpVlknvMgsbBzIduE
-Hdgz2YaprNWkhTaRWsLkb+cBAJZNVrs/FgbiaF5MN6VJt0kwc3cvr+hw/LzgTjzl
-bFgC
-=azT/
+iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCay1B9RsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndg7hAEA5ejy+4bvShgwlhg1SJTL
+toQCelXAT/u15oXkpn54nQMBALPP4FYuLB5HCvqp21EJPynxAI7T98CESZw2BIRe
+wTUF
+=EQiT
 -----END PGP SIGNATURE-----
