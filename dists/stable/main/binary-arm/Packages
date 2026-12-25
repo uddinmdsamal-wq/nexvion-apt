@@ -1,12 +1,12 @@
 Package: nexvion
-Version: 1.6.2
+Version: 1.8.2
 Architecture: arm
 Maintainer: Nexvion Team
-Filename: pool/main/n/nexvion/nexvion_1.6.2_arm.deb
-Size: 1196902
-MD5sum: 832b5342e7947b9ab98c609f0505358f
-SHA1: e03bffea33ae20330f5e147b7b64618aa182bd12
-SHA256: 40f1163f086d618eef425ea6ef2a5c8a4f140ef25f6774af2e8bd41a47dbc38e
+Filename: pool/main/n/nexvion/nexvion_1.8.2_arm.deb
+Size: 1697760
+MD5sum: a69495f653b467094b3a68258f1264ca
+SHA1: d1d35f7b4a2dca3393722e086710041cfb759664
+SHA256: 973cb5145d639fcb571409d837949869ab5bcc11066c80f58a6b3db393563679
 Description: Nexvion Package Manager
  A modular native C++ package manager for Termux.
 

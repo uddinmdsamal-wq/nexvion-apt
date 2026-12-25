@@ -1,24 +1,57 @@
 <!--
 NEXVION README
 Founder: MD Saiyedul Mursalin
-Release documented: v1.1.1
+Release documented: v1.6.2
 Public project documentation.
-Personal family details and date of birth are intentionally excluded from this public README.
 -->
+# 🚀 NEXVION APT
 
+### Official APT Package Repository for Nexvion
+
+<p align="center">
+
+**BUILD. MANAGE. INNOVATE.**
+
+**The Official Package Distribution Channel of the Nexvion Ecosystem.**
+
+</p>
+
+---
+
+## 🌐 Official Repository Identity
+
+**Nexvion APT (`nexvion-apt`)** is the official public APT package repository of **Nexvion**.
+
+It serves as the official package distribution channel for the Nexvion ecosystem, providing public repository metadata and Debian package archives through GitHub Pages over HTTPS.
+
+## 🔗 Official Links
+
+| Resource | Official URL |
+|:---|:---|
+| **Official GitHub Repository** | [nexvion-apt](https://github.com/uddinmdsamal-wq/nexvion-apt) |
+| **Official APT Website** | [Nexvion APT](https://uddinmdsamal-wq.github.io/nexvion-apt/) |
+| **Official Installation Script** | [install.sh](https://uddinmdsamal-wq.github.io/nexvion-apt/install.sh) |
+| **Repository Source Code** | [Browse Source](https://github.com/uddinmdsamal-wq/nexvion-apt/tree/main) |
+| **Raw Repository README** | [README.md](https://raw.githubusercontent.com/uddinmdsamal-wq/nexvion-apt/main/README.md) |
+
+---
+
+**NEXVION APT — The Official APT Package Repository for Nexvion.**
+
+---
 <!-- Documentation section 01: NEXVION — Independent Software & Package Management Ecosystem -->
 
 # 🚀 NEXVION
 ## BUILD. MANAGE. INNOVATE.
 **An Independent Software & Package Management Ecosystem**
 
+## **Know More About the Founder**
+
 Founded and Created by: **MD Saiyedul Mursalin**
 Creator's Father's name: **MD Samal Uddin**
 Creator's Mother's name: **Muktoza Khatun**
-Birth Of Creator: **16/3/2012**
-Creator Age: **14 years**
 Project: Nexvion
-Latest development release documented here: **v1.1.1**
+Latest development release documented here: **v1.6.2**
 First public APT release: **v1.0.0 — 21 December 2026**
 Multi-architecture release milestone: **v1.1.1 — 23 December 2026**
 Primary platform: Termux on Android
@@ -56,7 +89,7 @@ nex --version
 2. Project Identity and Founder
 3. Mission, Vision, and Principles
 4. Release History
-5. v1.1.1 Multi-Architecture Milestone
+5. v1.6.2 Multi-Architecture Milestone
 6. Supported Architectures
 7. System Architecture
 8. Native C++ Package Manager
@@ -91,6 +124,7 @@ The project combines a native C++ client, Python package-management components, 
 The initial deployment target is Termux on Android.
 The project is designed as an evolving engineering effort rather than a claim of a finished enterprise-grade ecosystem.
 
+- Current documented release: v1.6.2 (24 December 2026). Status: Updated backend and server architecture with expanded command support and additional features.
 ### 1.1 What Nexvion aims to provide
 - A native command-line package-management interface.
 - A distribution format based on Debian packages.
@@ -233,7 +267,11 @@ Release notes should explain the reason for every version increment.
 
 ---
 
-## 5. v1.1.1 Multi-Architecture Milestone
+## 5. v1.6.2 Multi-Architecture Milestone
+
+**Release summary:** Update the Nexvion release documentation. Add the verified changes and features for this release here. Major backend and server architecture improvements, expanded command functionality, and new features to enhance Nexvion’s overall capabilities.
+**Release status:** Updated backend and server architecture with expanded command support and additional features.
+**Release date:** 24 December 2026
 ### 5.1 Objective
 The primary objective of v1.1.1 was to move beyond the original aarch64-only package and publish architecture-specific Debian packages.
 
@@ -501,7 +539,7 @@ The native Nexvion executable is distributed using Debian package format.
 ### 11.2 v1.0.0 package
 Reported initial package: `nexvion_1.0.0_aarch64.deb`.
 
-### 11.3 v1.1.1 packages
+### 11.3 Current release packages
 ```text
 nexvion_1.1.1_aarch64.deb
 nexvion_1.1.1_arm.deb
@@ -511,7 +549,7 @@ nexvion_1.1.1_x86_64.deb
 
 ### 11.4 Package metadata
 - Package: nexvion
-- Version: 1.1.1
+- Version: 1.6.2
 - Architecture: architecture-specific
 - Maintainer: Nexvion
 
@@ -815,6 +853,8 @@ It does not prove that every package-management feature works correctly.
 ---
 
 ## 18. Testing and Validation
+
+- Current release v1.6.2 status: Updated backend and server architecture with expanded command support and additional features.
 ### 18.1 Testing objective
 Testing should verify package correctness, architecture matching, repository consistency, signature validity, installation behaviour, and basic runtime operation.
 
@@ -1392,7 +1432,7 @@ Release date: YYYY-MM-DD
 ## Appendix G — Architecture Test Record Template
 | Field | Value |
 |---|---|
-| Release | v1.1.1 |
+| Release | v1.6.2 |
 | Architecture | Fill in |
 | Device or emulator | Fill in |
 | Android version | Fill in |
@@ -1591,107 +1631,485 @@ Release notes should match the actual artifacts.
 Known issues should be recorded.
 Prior stable releases should remain recoverable.
 
-## Appendix M — Engineering Quality Framework
+### Engineering Reference 001 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-Nexvion follows a structured engineering quality process
-to maintain package reliability, repository consistency,
-security, and release integrity.
+### Engineering Reference 002 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.1 Build Engineering
+### Engineering Reference 003 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Record compiler and linker versions.
-- Record the target architecture.
-- Preserve build commands and logs.
-- Inspect generated executable formats.
-- Maintain reproducible build instructions.
+### Engineering Reference 004 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.2 Package Engineering
+### Engineering Reference 005 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Validate Debian package control metadata.
-- Confirm package version and architecture.
-- Inspect package contents.
-- Verify archive size and SHA256 digest.
-- Avoid unsafe archive extraction.
+### Engineering Reference 006 — Installation validation
+Test installation through the public APT source in a clean environment and retain the exact command output.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.3 Repository Engineering
+### Engineering Reference 007 — Runtime validation
+Run the supported command interface and test expected success and failure cases.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Maintain architecture-specific package indexes.
-- Verify package archive paths.
-- Regenerate compressed package indexes.
-- Validate Release metadata checksums.
-- Publish complete and consistent repository states.
+### Engineering Reference 008 — Upgrade validation
+When upgrade support is implemented, test upgrade from each maintained previous release.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.4 Security Engineering
+### Engineering Reference 009 — Removal validation
+When removal behaviour changes, verify that only package-owned files are removed.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Keep private signing keys confidential.
-- Verify repository signatures.
-- Document the public key fingerprint.
-- Plan key rotation and revocation.
-- Validate downloaded package data.
-- Avoid exposing credentials and secrets.
+### Engineering Reference 010 — Failure recovery
+Document what state remains after network, extraction, metadata, or package-manager failures.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.5 C++ Engineering
+### Engineering Reference 011 — Compatibility
+Record platform, architecture, Android version, Termux version, and relevant system dependencies.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Validate command-line arguments.
-- Handle filesystem failures.
-- Report network errors.
-- Return appropriate exit codes.
-- Test architecture-specific binaries.
+### Engineering Reference 012 — Security review
+Review input validation, archive extraction, key handling, network access, and error reporting.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.6 Python Engineering
+### Engineering Reference 013 — Release communication
+Publish concise notes describing changes, compatibility, validation, and known issues.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Validate package manifests.
-- Reject invalid package identifiers.
-- Handle interrupted downloads.
-- Validate archive contents.
-- Maintain package records consistently.
+### Engineering Reference 014 — Maintenance
+Schedule repository checks, key-management review, and documentation updates.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.7 Flask Service Engineering
+### Engineering Reference 015 — User support
+Request reproducible error information while reminding users to remove tokens, passwords, and private paths.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Validate request parameters.
-- Apply request size limits.
-- Handle server errors safely.
-- Protect administrative endpoints.
-- Monitor service availability.
+### Engineering Reference 016 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.8 Release Quality Gates
+### Engineering Reference 017 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-A release should pass the following quality gates:
+### Engineering Reference 018 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-1. Source compilation.
-2. Binary architecture inspection.
-3. Debian package validation.
-4. Package checksum verification.
-5. Repository index consistency.
-6. GPG signature verification.
-7. Public URL verification.
-8. Installation testing.
-9. Runtime testing.
-10. Release documentation review.
+### Engineering Reference 019 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.9 Evidence and Maintenance
+### Engineering Reference 020 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-Every important release result should include:
+### Engineering Reference 021 — Installation validation
+Test installation through the public APT source in a clean environment and retain the exact command output.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-- Release version.
-- Validation date.
-- Target architecture.
-- Test environment.
-- Test procedure.
-- Observed result.
-- Relevant logs.
-- Known limitations.
+### Engineering Reference 022 — Runtime validation
+Run the supported command interface and test expected success and failure cases.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-### M.10 Engineering Principle
+### Engineering Reference 023 — Upgrade validation
+When upgrade support is implemented, test upgrade from each maintained previous release.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-Nexvion prioritizes correctness, transparency,
-security, reproducibility, and maintainability.
+### Engineering Reference 024 — Removal validation
+When removal behaviour changes, verify that only package-owned files are removed.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-A feature should be documented according to its actual
-implementation and validation status.
+### Engineering Reference 025 — Failure recovery
+Document what state remains after network, extraction, metadata, or package-manager failures.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
-Future capabilities must remain clearly identified
-as planned development rather than completed features.
+### Engineering Reference 026 — Compatibility
+Record platform, architecture, Android version, Termux version, and relevant system dependencies.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 027 — Security review
+Review input validation, archive extraction, key handling, network access, and error reporting.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 028 — Release communication
+Publish concise notes describing changes, compatibility, validation, and known issues.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 029 — Maintenance
+Schedule repository checks, key-management review, and documentation updates.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 030 — User support
+Request reproducible error information while reminding users to remove tokens, passwords, and private paths.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 031 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 032 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 033 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 034 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 035 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 036 — Installation validation
+Test installation through the public APT source in a clean environment and retain the exact command output.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 037 — Runtime validation
+Run the supported command interface and test expected success and failure cases.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 038 — Upgrade validation
+When upgrade support is implemented, test upgrade from each maintained previous release.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 039 — Removal validation
+When removal behaviour changes, verify that only package-owned files are removed.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 040 — Failure recovery
+Document what state remains after network, extraction, metadata, or package-manager failures.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 041 — Compatibility
+Record platform, architecture, Android version, Termux version, and relevant system dependencies.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 042 — Security review
+Review input validation, archive extraction, key handling, network access, and error reporting.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 043 — Release communication
+Publish concise notes describing changes, compatibility, validation, and known issues.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 044 — Maintenance
+Schedule repository checks, key-management review, and documentation updates.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 045 — User support
+Request reproducible error information while reminding users to remove tokens, passwords, and private paths.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 046 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 047 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 048 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 049 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 050 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 051 — Installation validation
+Test installation through the public APT source in a clean environment and retain the exact command output.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 052 — Runtime validation
+Run the supported command interface and test expected success and failure cases.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 053 — Upgrade validation
+When upgrade support is implemented, test upgrade from each maintained previous release.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 054 — Removal validation
+When removal behaviour changes, verify that only package-owned files are removed.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 055 — Failure recovery
+Document what state remains after network, extraction, metadata, or package-manager failures.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 056 — Compatibility
+Record platform, architecture, Android version, Termux version, and relevant system dependencies.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 057 — Security review
+Review input validation, archive extraction, key handling, network access, and error reporting.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 058 — Release communication
+Publish concise notes describing changes, compatibility, validation, and known issues.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 059 — Maintenance
+Schedule repository checks, key-management review, and documentation updates.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 060 — User support
+Request reproducible error information while reminding users to remove tokens, passwords, and private paths.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 061 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 062 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 063 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 064 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 065 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 066 — Installation validation
+Test installation through the public APT source in a clean environment and retain the exact command output.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 067 — Runtime validation
+Run the supported command interface and test expected success and failure cases.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 068 — Upgrade validation
+When upgrade support is implemented, test upgrade from each maintained previous release.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 069 — Removal validation
+When removal behaviour changes, verify that only package-owned files are removed.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 070 — Failure recovery
+Document what state remains after network, extraction, metadata, or package-manager failures.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 071 — Compatibility
+Record platform, architecture, Android version, Termux version, and relevant system dependencies.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 072 — Security review
+Review input validation, archive extraction, key handling, network access, and error reporting.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 073 — Release communication
+Publish concise notes describing changes, compatibility, validation, and known issues.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 074 — Maintenance
+Schedule repository checks, key-management review, and documentation updates.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 075 — User support
+Request reproducible error information while reminding users to remove tokens, passwords, and private paths.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 076 — Build reproducibility
+Record compiler, linker, SDK, NDK, flags, environment, source revision, and build timestamp for every artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 077 — Artifact integrity
+Record each package filename, byte size, and SHA256 digest, then compare the published archive with the locally validated artifact.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 078 — Package metadata
+Inspect package name, version, architecture, maintainer, dependencies, installed size, and file list.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 079 — Repository consistency
+Verify that all index paths, archive paths, checksums, sizes, and architecture declarations agree.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
+
+### Engineering Reference 080 — Signature verification
+Verify the clear-signed and detached signatures using the intended trusted public key.
+Release relevance: apply this check when preparing or maintaining Nexvion v1.1.1 and later releases.
+Expected record: date, environment, command or procedure, observed result, and reviewer.
+Status: maintainers should mark this item complete only after the corresponding evidence is retained.
 
 ## Architecture Validation Record — aarch64
 NDK target: `aarch64-linux-android`
@@ -1980,11 +2398,12 @@ An Android terminal and Linux environment.
 |---|---|---|
 | 1.0 | Initial project documentation | Described the first public APT release. |
 | 1.1.1 | Multi-architecture update | Documents four architecture targets and the reported v1.1.1 release milestone. |
+| 1.6.2 | 24 December 2026 | Update the Nexvion release documentation. Add the verified changes and features for this release here. Major backend and server architecture improvements, expanded command functionality, and new features to enhance Nexvion’s overall capabilities. |
 
 ## Maintainer Sign-off Template
-Release: v1.1.1
+Release: v1.6.2
 Maintainer: MD Saiyedul Mursalin
-Date: 23 December 2026
+Date: 24 December 2026
 Source revision: [record commit]
 Package digests: [record digests]
 Architecture test logs: [record log locations]

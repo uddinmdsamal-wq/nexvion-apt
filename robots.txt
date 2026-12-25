@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uddinmdsamal-wq.github.io/nexvion-apt/sitemap.xml
