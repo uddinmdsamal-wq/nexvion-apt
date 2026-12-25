@@ -1,6 +1,13 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
+Origin: Nexvion
+Label: Nexvion
+Suite: stable
+Codename: stable
+Architectures: aarch64 arm i686 x86_64
+Components: main
+Description: Nexvion APT Package Repository
 Date: Fri, 25 Dec 2026 17:05:01 +0000
 MD5Sum:
  c44fbe236dfe29c4a92a642dfb5d2650               38 Release
@@ -44,9 +51,9 @@ SHA512:
  c9881ea2f4fec9b2599e48cce49b67a6535d22e21e86ed4c6893e7eadd267d117406fd9b625c18de2f04c059283063bb1529cb89def9ef21b8c9b723e1212833              307 main/binary-x86_64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCay6iPRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68ndhz+QD9EgiOxqKmDMq16H9XFYjI
-yRNzYLbgPTFPbqUQVFchMFMBAKFYF2XJLLDkq1G4yRAH4WgrvrtT59ft+CYEs4x2
-zdIO
-=u6Wo
+iJEEARYKADkWIQTvZImCAS0r+VpQkJqkV0HiDryd2AUCay6nCBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQpFdB4g68nditXgD+MCZadwKa/CL0u9iRG5P9
+BMoLxNmrMdkpRbzv9psoRycBANkm2AbdV0SY7oXy7WDL/uAOdHDbqOTjayFlf27n
+r/0A
+=fQ1c
 -----END PGP SIGNATURE-----

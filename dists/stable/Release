@@ -1,3 +1,10 @@
+Origin: Nexvion
+Label: Nexvion
+Suite: stable
+Codename: stable
+Architectures: aarch64 arm i686 x86_64
+Components: main
+Description: Nexvion APT Package Repository
 Date: Fri, 25 Dec 2026 17:05:01 +0000
 MD5Sum:
  c44fbe236dfe29c4a92a642dfb5d2650               38 Release
